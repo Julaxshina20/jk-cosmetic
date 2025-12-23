@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <title>JK Cosmetics Shop</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="" name="keywords">
+        <meta content="" name="description">
+
+
+         <!-- favicon -->
+    <link rel="icon" type="image/x-icon" href="img/logo.jpg">
+
+
+        <!-- Google Web Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet"> 
+
+        <!-- Icon Font Stylesheet -->
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+        <!-- Libraries Stylesheet -->
+        <link href="lib/animate/animate.min.css" rel="stylesheet">
+        <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+
+        <!-- Customized Bootstrap Stylesheet -->
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+
+        <!-- Template Stylesheet -->
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+
+    <body>
+
+        <!-- Spinner Start -->
+        <div id="spinner" class="show w-100 vh-100 bg-white position-fixed translate-middle top-50 start-50  d-flex align-items-center justify-content-center">
+            <div class="spinner-grow text-primary" role="status"></div>
+        </div>
+        <!-- Spinner End -->
+
+
+       <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-spa"></i> JK Cosmetics
+        </div>
+        <div class="nav-links">
+            <a href="index.html"><i class="fas fa-home active"></i> Home</a>
+
+            <a href="shop.html"><i class="fas fa-store"></i> Shop</a>
+            
+            <a href="contact.html"><i class="fas fa-envelope"></i> Contact Us</a>
+
+            <a href="cart.html" class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </a>
+
+        </div>
+    </nav>
+        <!-- Navbar End -->
+
+
+        <!-- Modal Search Start -->
+        <div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-fullscreen">
+                <div class="modal-content rounded-0">
+                    <div class="modal-header">
+                        <h4 class="modal-title mb-0" id="exampleModalLabel">Search by keyword</h4>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body d-flex align-items-center">
+                        <div class="input-group w-75 mx-auto d-flex">
+                            <input type="search" class="form-control p-3" placeholder="keywords" aria-describedby="search-icon-1">
+                            <span id="search-icon-1" class="input-group-text p-3"><i class="fa fa-search"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Modal Search End -->
+
+
+
+        <!-- Carousel Start -->
+        <div class="container-fluid carousel-header px-0">
+            <div id="carouselId" class="carousel slide" data-bs-ride="carousel">
+               
+                <div class="carousel-inner" role="listbox">
+                    <div class="carousel-item active">
+                        <img src="img/a2.avif" class="img-fluid" alt="Image">
+                        <div class="carousel-caption">
+                            <div class="p-3" style="max-width: 900px;">
+                                <h1 class="display-1 text-capitalize text-dark mb-3">Welcome to JK Cosmetics Shop </h1>
+                                <p class="mx-md-5 fs-4 px-4 mb-5 text-dark"> </p>
+                                     <div class="d-flex align-items-center justify-content-center">
+                                    <a class="btn btn-primary btn-primary-outline-0 rounded-pill py-3 px-5" href="contact.html">Contact</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselId" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselId" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+        <!-- Carousel End -->
+
+
+        <!-- Services Start -->
+       
+        <!-- Services End -->
+
+        
+        <!-- About Start -->
+       
+        <!-- Modal Video -->
+       
+        <!-- About End -->
+
+
+        
+
+
+        <!-- Gallery Start -->
+        <div class="container-fluid gallery py-5">
+            <div class="container py-5">
+                <div class="text-center mx-auto mb-5" style="max-width: 800px;">
+                    <p class="fs-4 text-uppercase text-primary">Our Gallery</p>
+                    <h1 class="display-4 mb-4">Let's See Our Gallery</h1>
+                </div>
+                <div class="tab-class text-center">
+                    <ul class="nav nav-pills d-inline-flex justify-content-center mb-5">
+                        <li class="nav-item">
+                            <a class="d-flex mx-3 py-2 border border-primary bg-light rounded-pill active" data-bs-toggle="pill" href="#tab-1">
+                                <span class="text-dark" style="width: 150px;">All Gallery</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="d-flex py-2 mx-3 border border-primary bg-light rounded-pill" data-bs-toggle="pill" href="#tab-2">
+                                <span class="text-dark" style="width: 150px;">Skin </span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="d-flex mx-3 py-2 border border-primary bg-light rounded-pill" data-bs-toggle="pill" href="#tab-3">
+                                <span class="text-dark" style="width: 150px;">Lipsticks</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="d-flex mx-3 py-2 border border-primary bg-light rounded-pill" data-bs-toggle="pill" href="#tab-4">
+                                <span class="text-dark" style="width: 150px;">Face</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="d-flex mx-3 py-2 border border-primary bg-light rounded-pill" data-bs-toggle="pill" href="#tab-5">
+                                <span class="text-dark" style="width: 150px;">Eyes & Brows</span>
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="tab-content">
+                        <div id="tab-1" class="tab-pane fade show p-0 active">
+                            <div class="row g-4">
+                                <div class="col-lg-12">
+                                    <div class="row g-4">
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/fou1.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Skin Care</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/fou1.png" data-lightbox="Gallery-1" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/conc2.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Stream Bath</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/conc2.png" data-lightbox="Gallery-2" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/blu4.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Stone Therapy</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/blu4.png" data-lightbox="Gallery-3" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                         <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/shadow3.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Face Massage</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/shadow3.png" data-lightbox="Gallery-8" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/lipbam1.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Face Massage</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/lipbam1.png" data-lightbox="Gallery-4" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/lipglo1.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Skin Care</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/lipglo1.png" data-lightbox="Gallery-5" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/lipplum1.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Stream Bath</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/lipplum1.png" data-lightbox="Gallery-6" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/liner1.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Stone Therapy</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/liner1.png" data-lightbox="Gallery-7" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/mas1.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Face Massage</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/mas1.png" data-lightbox="Gallery-8" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                         <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/serum2.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Face Massage</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/serum2.png" data-lightbox="Gallery-8" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                         <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/sun1.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Face Massage</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/sun1.png" data-lightbox="Gallery-8" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                         <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/toner3.avif" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Face Massage</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/toner3.avif" data-lightbox="Gallery-8" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    
+
+                        <div id="tab-2" class="tab-pane fade show p-0 ">
+                            <div class="row g-4">
+                                <div class="col-lg-12">
+                                    <div class="row g-4">
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/toner3.avif" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Skin Care</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/toner3.avif" data-lightbox="Gallery-1" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/toner4.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Stream Bath</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/toner4.png" data-lightbox="Gallery-2" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/sun1.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Face Massage</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/sun1.png" data-lightbox="Gallery-4" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/sun3.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Face Massage</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/sun3.png" data-lightbox="Gallery-4" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/serum2.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Face Massage</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/serum2.png" data-lightbox="Gallery-4" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/serum3.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Stone Therapy</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/serum3.png" data-lightbox="Gallery-3" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                       
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                       <div id="tab-3" class="tab-pane fade show p-0">
+                            <div class="row g-4">
+                                <div class="col-lg-12">
+                                    <div class="row g-4">
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/lipbam1.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Skin Care</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/lipbam1.png" data-lightbox="Gallery-1" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/lipbam10.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Stream Bath</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/lipbam10.png" data-lightbox="Gallery-2" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/lipglo1.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Stone Therapy</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/lipglo1.png" data-lightbox="Gallery-3" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/lipglo2.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Face Massage</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/lipglo2.png" data-lightbox="Gallery-4" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/lipglo9.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Skin Care</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/lipglo9.png" data-lightbox="Gallery-5" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/lipplum1.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Stream Bath</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/lipplum1.png" data-lightbox="Gallery-6" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/lipplum2.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Stone Therapy</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/lipplum2.png" data-lightbox="Gallery-7" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                       
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="tab-4" class="tab-pane fade show p-0 ">
+                            <div class="row g-4">
+                                <div class="col-lg-12">
+                                    <div class="row g-4">
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/fou1.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Skin Care</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/fou1.png" data-lightbox="Gallery-1" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/fou7.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Stream Bath</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/fou7.png" data-lightbox="Gallery-2" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/fou5.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Stone Therapy</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/fou5.png" data-lightbox="Gallery-3" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/conc2.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Skin Care</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/conc2.png" data-lightbox="Gallery-5" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/conc3.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Stream Bath</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/conc3.png" data-lightbox="Gallery-6" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/conc4.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Stone Therapy</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/conc4.png" data-lightbox="Gallery-7" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/blu4.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Face Massage</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/blu4.png" data-lightbox="Gallery-8" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/blu6.avif" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Face Massage</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/blu6.avif" data-lightbox="Gallery-4" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                       <div id="tab-5" class="tab-pane fade show p-0 ">
+                            <div class="row g-4">
+                                <div class="col-lg-12">
+                                    <div class="row g-4">
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/liner1.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Skin Care</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/liner1.png" data-lightbox="Gallery-1" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/liner2.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Stream Bath</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/liner2.png" data-lightbox="Gallery-2" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/liner3.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Stone Therapy</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/liner3.png" data-lightbox="Gallery-3" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/liner4.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Face Massage</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/liner4.png" data-lightbox="Gallery-4" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/mas1.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Skin Care</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/mas1.png" data-lightbox="Gallery-5" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/mas4.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Stream Bath</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/mas4.png" data-lightbox="Gallery-6" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3">
+                                            <div class="gallery-img">
+                                                <img class="img-fluid rounded w-100" src="img/mas5.png" alt="">
+                                                <div class="gallery-overlay p-4">
+                                                    <h4 class="text-secondary">Stone Therapy</h4>
+                                                </div>
+                                                <div class="search-icon">
+                                                    <a href="img/mas5.png" data-lightbox="Gallery-7" class="my-auto"><i class="fas fa-search-plus btn-primary btn-primary-outline-0 rounded-circle p-3"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                       
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- gallery End -->
+
+ 
+
+
+        <!-- Testimonial Start -->
+        <div class="container-fluid testimonial py-5">
+            <div class="container py-5">
+                <div class="text-center mx-auto mb-5" style="max-width: 800px;">
+                    <p class="fs-4 text-uppercase text-primary">Testimonial</p>
+                    <h1 class="display-4 mb-4 text-white">What Our Clients Say!</h1>
+                </div>
+                <div class="owl-carousel testimonial-carousel">
+                    <div class="testimonial-item rounded p-4">
+                        <div class="row">
+                            <div class="col-4">
+                                <div class="d-flex flex-column mx-auto">
+                                    <div class="rounded-circle mb-4" style="border: dashed; border-color: var(--bs-white);">
+                                        <img src="img/tes3.webp" class="img-fluid rounded-circle" alt="">
+                                    </div>
+                                    <div class="text-center">
+                                        <h4 class="mb-2 text-primary">Jula</h4>
+                                        <p class="m-0 text-white">Beautician</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-8">
+                                <div class="position-absolute" style="top: 20px; right: 25px;">
+                                    <i class="fa fa-quote-right fa-2x text-secondary"></i>
+                                </div>
+                                <div class="testimonial-content">
+                                    <div class="d-flex mb-4">
+                                       
+                                    </div>
+                                    <p class="fs-5 mb-0 text-white"> 
+                                         "Share your beauty experience with us! ✨
+                                         We value your feedback to serve you better.
+                                         Loved our products? Let us know! 💄
+                                         Your honest reviews help others choose with confidence."
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item rounded p-4">
+                        <div class="row">
+                            <div class="col-4">
+                                <div class="d-flex flex-column mx-auto">
+                                    <div class="rounded-circle mb-4" style="border: dashed; border-color: var(--bs-white);">
+                                        <img src="img/tes2.jpg" class="img-fluid rounded-circle" alt="">
+                                    </div>
+                                    <div class="text-center">
+                                        <h4 class="mb-2 text-primary">Banu</h4>
+                                        <p class="m-0 text-white">Cosmetologist</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-8">
+                                <div class="position-absolute" style="top: 20px; right: 25px;">
+                                    <i class="fa fa-quote-right fa-2x text-secondary"></i>
+                                </div>
+                                <div class="testimonial-content">
+                                    <div class="d-flex mb-4">
+                                      
+                                    </div>
+                                    <p class="fs-5 mb-0 text-white">
+                                        "Thank you for choosing us! 💄
+                                         We’d love to hear your thoughts.
+                                         Your reviews guide new customers.
+                                        Together, let’s redefine beauty!"
+
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item rounded p-4">
+                        <div class="row">
+                            <div class="col-4">
+                                <div class="d-flex flex-column mx-auto">
+                                    <div class="rounded-circle mb-4" style="border: dashed; border-color: var(--bs-white);">
+                                        <img src="img/tes1.jpg" class="img-fluid rounded-circle" alt="">
+                                    </div>
+                                    <div class="text-center">
+                                        <h4 class="mb-2 text-primary">Sahana</h4>
+                                        <p class="m-0 text-white">Makeup artist</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-8">
+                                <div class="position-absolute" style="top: 20px; right: 25px;">
+                                    <i class="fa fa-quote-right fa-2x text-secondary"></i>
+                                </div>
+                                <div class="testimonial-content">
+                                    <div class="d-flex mb-4">
+                                       
+                                    </div>
+                                    <p class="fs-5 mb-0 text-white">
+                                      "Your opinion matters to us! 💕
+                                      Tell us how our products worked for you.
+                                      Every review makes us better.
+                                      Help others shop with confidence!" </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                      <div class="testimonial-item rounded p-4">
+                        <div class="row">
+                            <div class="col-4">
+                                <div class="d-flex flex-column mx-auto">
+                                    <div class="rounded-circle mb-4" style="border: dashed; border-color: var(--bs-white);">
+                                        <img src="img/tes4.jpeg" class="img-fluid rounded-circle" alt="">
+                                    </div>
+                                    <div class="text-center">
+                                        <h4 class="mb-2 text-primary">Julax</h4>
+                                        <p class="m-0 text-white">Massage therapist</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-8">
+                                <div class="position-absolute" style="top: 20px; right: 25px;">
+                                    <i class="fa fa-quote-right fa-2x text-secondary"></i>
+                                </div>
+                                <div class="testimonial-content">
+                                    <div class="d-flex mb-4">
+                                      
+                                    </div>
+                                    <p class="fs-5 mb-0 text-white">
+                                         "Glow starts with the right choice! ✨
+                                         Tried our products? Share your review.
+                                         Your feedback inspires us.
+                                         Let’s spread beauty together!"  </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Testimonial End -->
+
+
+
+        <!-- Contact Start -->
+        <div class="container-fluid py-5">
+            <div class="container py-5">
+                <div class="row g-4 align-items-center">
+                    <div class="col-12">
+                        <div class="row g-4">
+                            <div class="col-lg-4">
+                                <div class="d-inline-flex bg-light w-100 border border-primary p-4 rounded">
+                                    <i class="fas fa-map-marker-alt fa-2x text-primary me-4"></i>
+                                    <div>
+                                        <h4>Address</h4>
+                                        <p class="mb-0">JAffna Town. </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="d-inline-flex bg-light w-100 border border-primary p-4 rounded">
+                                    <i class="fas fa-envelope fa-2x text-primary me-4"></i>
+                                    <div>
+                                        <h4>Mail Us</h4>
+                                        <p class="mb-0">julakshanajula@gmail.com</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="d-inline-flex bg-light w-100 border border-primary p-4 rounded">
+                                    <i class="fa fa-phone-alt fa-2x text-primary me-4"></i>
+                                    <div>
+                                        <h4>Telephone</h4>
+                                        <p class="mb-0"> +94 78 208 2932 </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                       
+                           <div class="rounded">
+                              <iframe class="rounded-top w-100"
+                                src="https://www.google.com/maps?q=Jaffna%20Town,%20Sri%20Lanka&output=embed"
+                                allowfullscreen=""
+                                loading="lazy" style="height: 450px; margin-bottom: -6px;">
+                              </iframe>
+                           </div>
+                       
+
+                        <div class=" text-center p-4 rounded-bottom bg-primary">
+                            <h4 class="text-white fw-bold">Follow Us</h4>
+                            <div class="d-flex align-items-center justify-content-center">
+                                <a href="#" class="btn btn-light btn-light-outline-0 btn-square rounded-circle me-3"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" class="btn btn-light btn-light-outline-0 btn-square rounded-circle me-3"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="btn btn-light btn-light-outline-0 btn-square rounded-circle me-3"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="btn btn-light btn-light-outline-0 btn-square rounded-circle"><i class="fab fa-linkedin-in"></i></a>
+                            </div>   
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Contact End -->
+
+
+
+        <!-- Footer Start -->
+        <div class="container-fluid footer py-5">
+            <div class="container py-5">
+                <div class="row g-5">
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item">
+                             <img src="img/jk3.jpg" class="img-fluid" alt="Image">
+                           
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="mb-4 text-white">Quick Links</h4>
+                            <a href="index.html"><i class="fas fa-angle-right me-2"></i> Home</a> 
+                            <a href="shop.html"><i class="fas fa-angle-right me-2"></i> Shop</a> 
+                            <a href="contact.html"><i class="fas fa-angle-right me-2"></i> Contact</a> 
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                        <div class="footer-item d-flex flex-column">
+                            <h4 class="mb-4 text-white">Contact</h4> 
+                            <p class="text-white"><i class="fas fa-envelope"></i> julakshanajula@gmail.com </p>
+                            <p class="text-white"><i class="fa fa-phone-alt"></i> +94 78 208 2932 </p>
+                            <p class=" text-white"> <i class="fas fa-map-marker-alt"></i> JAffna Town. </p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-6 col-xl-3">
+                          <h4 class="mb-4 text-white">Follow us</h4> 
+                           
+                        <div class="d-flex">
+                          
+                          <p class="text-white"> <a href="" class="btn btn-light btn-light-outline-0 btn-sm-square rounded-circle me-2"><i class="fab fa-facebook-f"></i></a> </p>
+                            <p class="text-white"><a href="" class="btn btn-light btn-light-outline-0 btn-sm-square rounded-circle me-2"><i class="fab fa-twitter"></i></a></p>
+                           <p class="text-white"> <a href="" class="btn btn-light btn-light-outline-0 btn-sm-square rounded-circle me-2"><i class="fab fa-instagram"></i></a> </p>
+                           <p class="text-white"><a href="" class="btn btn-light btn-light-outline-0 btn-sm-square rounded-circle me-0"><i class="fab fa-linkedin-in"></i></a> </p>
+                         </div>
+                   </div>
+            </div>
+        </div>
+        <!-- Footer End -->
+
+
+
+        <!-- Copyright Start -->
+        <div class="container-fluid copyright py-4">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                        <div class="col-md-4 text-center text-md-start mb-md-0">
+                         </div>
+                     <div class="col-md-4 text-center text-md-end text-white">
+                        <!--/*** This template is free as long as you keep the below author’s credit link/attribution link/backlink. ***/-->
+                        <!--/*** If you'd like to use the template without the below author’s credit link/attribution link/backlink, ***/-->
+                        <!--/*** you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". ***/-->
+                        <span class="text-light"><a href="#"><i class="fas fa-copyright text-light me-2"></i>JK Cosmetics Shop</a></span>
+                   
+                        Designed By <a class="border-bottom" href="index.html">JULA🤍</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Copyright End -->
+
+
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-primary btn-primary-outline-0 btn-md-square rounded-circle back-to-top"><i class="fa fa-arrow-up"></i></a>   
+
+        
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+
+     <script>
+    // Add this to index.html to test cart
+
+</script>
+    </body>
+
+</html>
